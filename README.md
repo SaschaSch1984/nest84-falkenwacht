@@ -12,8 +12,6 @@ An original fantasy defense and empire-building project from the NEST84 workshop
 - Offline single-player gameplay; optional LAN and WebDAV transfer features.
 - **Rosentor**, a separate companion Godot project based on Heimweg, with a portal pass system.
 
-> **Publication status:** The verified source archive is being uploaded. The full source tree and download files are not yet available in this repository.
-
 ## Run from source
 1. Install **Godot 4.8 Standard** from https://godotengine.org/.
 2. Open `Falkenwacht-6.0/project.godot`.

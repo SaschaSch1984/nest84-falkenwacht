@@ -1,0 +1,16 @@
+Die Tests starten in einer separaten Godot-Instanz mit einem eigenen Testordner.
+Unter Linux im entpackten Hauptordner mit Godot 4.8 ausführen.
+
+XDG_DATA_HOME="$(mktemp -d "$PWD/qa-ui.XXXXXX")" godot --headless --path Falkenwacht-6.0 --import
+XDG_DATA_HOME="$(mktemp -d "$PWD/qa-ui.XXXXXX")" godot --headless --path Falkenwacht-6.0 --script "$PWD/Tests/qa_ui4.gd"
+XDG_DATA_HOME="$(mktemp -d "$PWD/qa-ui.XXXXXX")" godot --headless --path Falkenwacht-6.0 --script "$PWD/Tests/qa_battle.gd"
+XDG_DATA_HOME="$(mktemp -d "$PWD/qa-ui.XXXXXX")" godot --headless --path Falkenwacht-6.0 --script res://tests/campaign.gd
+
+XDG_DATA_HOME="$(mktemp -d "$PWD/qa-ui.XXXXXX")" godot --headless --path Falkenwacht-6.0 --script "$PWD/Tests/qa_realm_ui.gd"
+XDG_DATA_HOME="$(mktemp -d "$PWD/qa-ui.XXXXXX")" godot --headless --path Falkenwacht-6.0 --script "$PWD/Tests/qa_battle5.gd"
+XDG_DATA_HOME="$(mktemp -d "$PWD/qa-ui.XXXXXX")" godot --headless --path Falkenwacht-6.0 --script "$PWD/Tests/qa_1000.gd"
+
+XDG_DATA_HOME="$(mktemp -d "$PWD/qa-ui.XXXXXX")" godot --headless --path Falkenwacht-6.0 --script "$PWD/Tests/qa_empire.gd"
+XDG_DATA_HOME="$(mktemp -d "$PWD/qa-ui.XXXXXX")" godot --headless --path Falkenwacht-6.0 --script "$PWD/Tests/qa_battle6.gd"
+
+Die Tests legen Spielstände an. Benutze dafür immer einen eigenen leeren Datenordner.

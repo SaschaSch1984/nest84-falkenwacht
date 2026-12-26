@@ -1,0 +1,51 @@
+HEIMWEG  ·  DAS ROSENTOR
+Eigenständige Zusatzfassung für Falkenwacht 6.0 auf Basis von Heimweg 0.3.0
+
+Öffne die project.godot in diesem Projekt mit Godot 4.8 Standard. Warte
+auf den ersten Import der Grafiken und drücke F5. Die drei Speicherplätze
+gehören dieser Fassung. Sie liegen im eigenen Ordner NEST84/Heimweg_Falkenwacht.
+Der Fortschritt aus der regulären Ausgabe von Heimweg bleibt unberührt.
+
+DIE LEERE LEINE
+
+Du erwachst hinter dem Südtor von Falkenwacht. Theo ist verschwunden.
+Tippe auf das Ziel unter deinen Lebenspunkten, um den Weg automatisch
+zu gehen. Mit E oder dem Aktionsknopf sprichst du Personen an.
+
+1. Suche Asgard am Kartentisch. Wähle zwischen der Verteidigung des Tors
+   und der Rettung der Familien. Die Rosen merken sich die Entscheidung.
+2. Sprich mit Yuna bei der Küche. Lass dir die Leberwurst geben.
+3. Hinter den Fässern an der goldenen Truhe findest du Theo. Wenn du ihn
+   in den Arm nimmst, begleitet er dich fortan dauerhaft.
+4. Über das Südtor gelangst du nach Aurecanto. Aus dem Freien kannst du
+   später mit F6 oder im Pausenmenü über „Falkenwacht“ zurückkehren,
+   solange sich kein Gegner in deiner Nähe befindet.
+
+DIE BEIDEN REISEPÄSSE
+
+Öffne in der Godot-Ausgabe von Falkenwacht 6.0 das Tor nach Heimweg und
+wähle „Pass ausstellen“. Kopiere den vollständigen Text ab ROSE6-.
+Kehre zu Heimweg zurück und sprich mit Tavia in der Wache. Alternativ
+öffnest du mit F6 oder im Pausenmenü das Rosentor. Füge den Pass ein
+und wähle „Pass einlesen“. Der Ausflug funktioniert auch ohne Pass.
+
+Die Mauerstärke verändert die Nordmauer der begehbaren Halle. Unter 800 LP
+brennt die Bresche. Mit mehr Gebieten hängen zusätzliche Banner über dem
+Kartentisch. Asgard kennt den Stand deiner Eroberungen. Nach dem Sieg über
+den Metzger der Verdammnis hat Theo eine besondere Begegnung.
+
+Die Wachschmiedin in der Halle fertigt ein tragbares Gegenstück deiner
+Waffe. Achte auf einen freien Gepäckplatz. Der Schaden der Kopie hängt
+von deinen Gebieten und deinem Fortschritt bei den Schwarzen Rosen ab.
+Ein neuer Pass aktualisiert die Vorlage und das vorhandene Gegenstück.
+Das Original in Falkenwacht bleibt erhalten.
+
+Wähle „HEIM6-Pass kopieren“ und füge diesen Text im Tor von Falkenwacht
+ein. Wähle dort „Gast aufnehmen“. Damit überträgst du den Namen, die
+Stufe, den Namen der getragenen Waffe und eine Tat. Die Beziehung zum
+Haus der Schwarzen Rosen kann die mitgebrachte Entscheidung verändern.
+
+Der Pass ist eine Momentaufnahme. Er ersetzt keinen Spielstand und
+verändert sich nach dem Kopieren nicht. Für neue Fortschritte stellst du
+einen neuen Pass aus. Beide Spiele bleiben offline voneinander unabhängig.
+
