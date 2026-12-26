@@ -37,3 +37,7 @@ Both Godot 4.8 projects imported successfully in headless mode. The battle (214)
 Original project code and project-created assets are offered under the MIT license to the extent the maintainer has rights to them. Bundled third-party components keep their own license notices; see THIRD_PARTY_NOTICES.md.
 
 [More NEST84 projects](https://nest84.de)
+
+## Development tracking
+
+See [ROADMAP.md](ROADMAP.md) for milestones and [GitHub Actions](https://github.com/SaschaSch1984/nest84-falkenwacht/actions) for automated checks. On a published tagged release, the separate desktop workflow attempts to build unsigned Windows and Linux ZIPs from that tag, with SHA-256 checksums. Check the release assets and workflow status before downloading.
